@@ -1,0 +1,751 @@
+
+
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Дьявольские фрукты — Система развития</title>
+
+<style>
+
+:root {
+
+    --blue: #70c9e8;
+
+    --deep-blue: #278bb8;
+
+    --light-blue: #e9f8ff;
+
+    --cyan: #b9eff5;
+
+    --gold: #e8bd67;
+
+    --text: #36566b;
+
+    --white: #ffffff;
+
+}
+
+* {
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    margin: 0;
+
+    padding: 30px 15px;
+
+    font-family: "Trebuchet MS", Arial, sans-serif;
+
+    background:
+
+        radial-gradient(circle at 10% 10%, #ffffff 0, transparent 30%),
+
+        linear-gradient(140deg, #dff7ff, #bceafa, #eafaff);
+
+    color: var(--text);
+
+}
+
+.container {
+
+    max-width: 1050px;
+
+    margin: auto;
+
+}
+
+.header {
+
+    text-align: center;
+
+    padding: 35px 20px;
+
+    background: linear-gradient(135deg, #8bdcf1, #4fb6df);
+
+    border: 3px solid white;
+
+    border-radius: 25px;
+
+    box-shadow: 0 8px 20px #5baac544;
+
+    color: white;
+
+    margin-bottom: 25px;
+
+}
+
+.header h1 {
+
+    margin: 0;
+
+    font-size: 32px;
+
+    text-shadow: 1px 2px 3px #348bad;
+
+}
+
+.header p {
+
+    margin: 12px 0 0;
+
+    font-size: 15px;
+
+    opacity: .95;
+
+}
+
+.section {
+
+    background: rgba(255,255,255,.88);
+
+    border: 2px solid white;
+
+    border-radius: 22px;
+
+    padding: 25px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 5px 16px #529fc522;
+
+}
+
+.section-title {
+
+    color: var(--deep-blue);
+
+    font-size: 23px;
+
+    margin: 0 0 12px;
+
+    padding-bottom: 12px;
+
+    border-bottom: 2px dashed #a5ddeb;
+
+}
+
+.description {
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+
+}
+
+.table-wrap {
+
+    overflow-x: auto;
+
+    border-radius: 14px;
+
+}
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 650px;
+
+    overflow: hidden;
+
+}
+
+th {
+
+    background: linear-gradient(135deg, #5fc2e4, #319bc6);
+
+    color: white;
+
+    padding: 15px 12px;
+
+    text-align: left;
+
+}
+
+td {
+
+    padding: 14px 12px;
+
+    border-bottom: 1px solid #d9edf5;
+
+    vertical-align: top;
+
+    line-height: 1.55;
+
+}
+
+tr:nth-child(even) {
+
+    background: #f0faff;
+
+}
+
+tr:hover {
+
+    background: #e1f6ff;
+
+}
+
+.rank {
+
+    display: inline-block;
+
+    min-width: 42px;
+
+    padding: 5px 9px;
+
+    text-align: center;
+
+    border-radius: 9px;
+
+    font-weight: bold;
+
+    color: #267da2;
+
+    background: #d7f3ff;
+
+    border: 1px solid #a6dff0;
+
+}
+
+.level {
+
+    font-weight: bold;
+
+    color: #277fa8;
+
+    white-space: nowrap;
+
+}
+
+.highlight {
+
+    background: #fff8e9;
+
+    border-left: 5px solid var(--gold);
+
+    padding: 15px 18px;
+
+    border-radius: 10px;
+
+    margin-top: 18px;
+
+    line-height: 1.65;
+
+}
+
+.info-card {
+
+    background: #f0faff;
+
+    border: 1px solid #c5eaf5;
+
+    padding: 17px;
+
+    border-radius: 14px;
+
+    margin: 13px 0;
+
+    line-height: 1.7;
+
+}
+
+.info-card h3 {
+
+    color: #278bb8;
+
+    margin: 0 0 8px;
+
+}
+
+.number {
+
+    display: inline-flex;
+
+    width: 27px;
+
+    height: 27px;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #65c6e7;
+
+    color: white;
+
+    font-weight: bold;
+
+    margin-right: 7px;
+
+}
+
+.notice {
+
+    padding: 17px;
+
+    border-radius: 13px;
+
+    background: #fff5e3;
+
+    border: 1px solid #f1d59d;
+
+    margin-top: 15px;
+
+    line-height: 1.7;
+
+}
+
+.footer {
+
+    text-align: center;
+
+    color: #478ba9;
+
+    padding: 15px;
+
+    font-size: 13px;
+
+}
+
+@media(max-width:600px) {
+
+    body { padding: 15px 9px; }
+
+    .header h1 { font-size: 25px; }
+
+    .section { padding: 17px 12px; }
+
+    .section-title { font-size: 20px; }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="header">
+
+        <h1>☀ ДЬЯВОЛЬСКИЕ ФРУКТЫ ☀</h1>
+
+        <p>Система развития, получения и коллекционирования</p>
+
+        <p>«Сила океана — в твоих руках!»</p>
+
+    </header>
+
+    <!-- ПРОКАЧКА -->
+
+    <section class="section">
+
+        <h2 class="section-title">Ⅰ. Прокачка фрукта</h2>
+
+        <p class="description">
+
+            Система развития дьявольских фруктов действует аналогично
+
+            системе рангов боевых стилей. Однако есть одно важное
+
+            исключение: далеко не каждый фрукт способен достичь ранга SSS.
+
+            Некоторые плоды, например рядовые зоаны, Бэнэ Бэнэ но Ми и
+
+            другие, сравнительно просты в освоении, поэтому их максимальный
+
+            потенциал ограничивается рангом S.
+
+            <br><br>
+
+            Чтобы узнать максимальный ранг конкретного фрукта,
+
+            обратитесь к администрации за его описанием.
+
+        </p>
+
+        <div class="table-wrap">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Уровень развития</th>
+
+                    <th>Ранг</th>
+
+                    <th>Прогресс</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td><span class="level">Начинающий</span><br>1–25 уровень</td>
+
+                    <td><span class="rank">D</span></td>
+
+                    <td>
+
+                        После получения фрукта вы имеете лишь слабое
+
+                        представление о его силе и возможностях.
+
+                        Вы практически не способны использовать
+
+                        техники плода, полагаясь преимущественно
+
+                        на свойства собственного тела.
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td><span class="level">Изучивший азы</span><br>25–75 уровень</td>
+
+                    <td><span class="rank">C</span></td>
+
+                    <td>
+
+                        Вы осваиваете самые простые техники своего
+
+                        фрукта. Например, пользователь Гому учится
+
+                        применять «Пистолет», а владелец Дзики —
+
+                        отбрасывать металлические предметы.
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td><span class="level">Продвинутый</span><br>75–150 уровень</td>
+
+                    <td><span class="rank">B</span></td>
+
+                    <td>
+
+                        Вы масштабируете свои возможности,
+
+                        совершенствуете контроль и учитесь
+
+                        эффективнее использовать способности плода.
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td><span class="level">Опытный</span><br>150–300 уровень</td>
+
+                    <td><span class="rank">A</span></td>
+
+                    <td>
+
+                        Вы осваиваете более сложные и мощные техники,
+
+                        требующие хорошего контроля над способностями.
+
+                        Например, пользователь Гому получает доступ
+
+                        ко второму и третьему Гиру.
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td><span class="level">Эпический</span><br>300–500 уровень</td>
+
+                    <td><span class="rank">S</span></td>
+
+                    <td>
+
+                        Вы достигаете высокого уровня владения фруктом.
+
+                        Для многих плодов это последняя ступень развития,
+
+                        на которой становится доступно пробуждение.
+
+                        Более сложные фрукты открывают особенно мощные
+
+                        способности. Пользователь Гому осваивает
+
+                        четвёртый Гир.
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td><span class="level">Легендарный</span><br>500–750 уровень</td>
+
+                    <td><span class="rank">SS</span></td>
+
+                    <td>
+
+                        Вы приближаетесь к пробуждению.
+
+                        Старые техники требуют меньше усилий,
+
+                        а контроль над способностями значительно
+
+                        улучшается. Пользователь Гому получает
+
+                        возможность применять различные вариации
+
+                        четвёртого Гира.
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td><span class="level">Пробуждение</span><br>750+ уровень</td>
+
+                    <td><span class="rank">SSS</span></td>
+
+                    <td>
+
+                        Вы достигаете пика развития своего фрукта.
+
+                        Пробуждение индивидуально для каждого типа:
+
+                        логии получают возможность воздействовать
+
+                        на окружающую среду, парамеции раскрывают
+
+                        дополнительные возможности своих способностей,
+
+                        а мифические зоаны обретают истинную форму
+
+                        своих существ.
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        </div>
+
+        <div class="highlight">
+
+            <b>✦ Важно!</b> Не каждый фрукт имеет все семь ступеней
+
+            развития. Максимальный ранг зависит от особенностей
+
+            конкретного плода. Уточняйте его у администрации.
+
+        </div>
+
+    </section>
+
+    <!-- ПОЛУЧЕНИЕ -->
+
+    <section class="section">
+
+        <h2 class="section-title">Ⅱ. Как получить дьявольский фрукт?</h2>
+
+        <p class="description">
+
+            Всё довольно просто: отправляйтесь на поиски фрукта
+
+            в просторах нашего мира! Для этого существует специальный
+
+            чат приключений.
+
+        </p>
+
+        <div class="info-card">
+
+            <h3><span class="number">1</span>Создание приключения</h3>
+
+            Создайте пост в чате приключений и укажите, что отправляетесь
+
+            на поиски дьявольского фрукта. Обязательно уточните,
+
+            какой именно плод вас интересует.
+
+        </div>
+
+        <div class="info-card">
+
+            <h3><span class="number">2</span>Ожидание результата</h3>
+
+            После завершения РП администрация сообщит вам,
+
+            удалось ли обнаружить искомый фрукт.
+
+        </div>
+
+        <div class="info-card">
+
+            <h3><span class="number">3</span>Шансы нахождения</h3>
+
+            Базовый шанс обнаружения фрукта составляет 10%.
+
+            За каждое последующее РП шанс увеличивается ещё на 10%.
+
+        </div>
+
+        <div class="highlight">
+
+            <b>✦ Ивенты!</b> В сообществе также будут проводиться
+
+            различные мероприятия, в рамках которых можно получить
+
+            любой из свободных фруктов. Подробности появятся
+
+            непосредственно перед началом мероприятий.
+
+        </div>
+
+    </section>
+
+    <!-- КОЛЛЕКЦИОНИРОВАНИЕ -->
+
+    <section class="section">
+
+        <h2 class="section-title">Ⅲ. Коллекционирование фруктов</h2>
+
+        <div class="info-card">
+
+            <h3>Можно ли не съедать найденный фрукт?</h3>
+
+            Конечно! После получения фрукта вы можете оставить его
+
+            в своей коллекции, не употребляя. Не забудьте отметить
+
+            его наличие в своём профиле.
+
+        </div>
+
+        <div class="info-card">
+
+            <h3>Можно ли собрать несколько фруктов?</h3>
+
+            Одного фрукта недостаточно? Тогда отправляйтесь на поиски
+
+            снова! Вы можете собирать целую коллекцию плодов
+
+            и распоряжаться каждым из них по своему усмотрению.
+
+            <br><br>
+
+            Однако при повторных поисках получаемый фрукт определяется
+
+            случайным образом. Вы не можете заранее выбрать,
+
+            какой именно плод обнаружите.
+
+            <br><br>
+
+            Правила поиска остаются прежними: базовый шанс составляет
+
+            10% и увеличивается на 10% за каждое последующее РП.
+
+        </div>
+
+        <div class="info-card">
+
+            <h3>Что можно делать с найденными фруктами?</h3>
+
+            Если в вашем инвентаре имеются свободные фрукты,
+
+            вы можете:
+
+            <ul>
+
+                <li>Добровольно подарить их другому участнику.</li>
+
+                <li>Передать их на собственных условиях.</li>
+
+                <li>Потерять фрукт в результате соответствующего события.</li>
+
+                <li>Защитить свою коллекцию в случае вызова на бой.</li>
+
+            </ul>
+
+        </div>
+
+        <div class="info-card">
+
+            <h3>Вызов на бой за фрукт</h3>
+
+            Каждый участник имеет право бросить вам вызов
+
+            и сразиться за находящийся в вашем инвентаре фрукт.
+
+            В случае вашего отказа от поединка или поражения
+
+            фрукт автоматически переходит оппоненту.
+
+        </div>
+
+        <div class="notice">
+
+            <b>⚠ Важное правило!</b><br>
+
+            Для реализации перечисленных возможностей необходимо
+
+            написать в личные сообщения администратору или квестоводу,
+
+            чтобы поставить его в известность.
+
+            <br><br>
+
+            <b>Обратите внимание:</b> правила передачи и отъёма
+
+            распространяются исключительно на фрукты, находящиеся
+
+            в свободном доступе, то есть не съеденные пользователями.
+
+            Отобрать уже съеденный другим игроком фрукт невозможно!
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        ✦ Grand Line • Devil Fruits • Vivi Style ✦
+
+    </footer>
+
+</div>
+
+</body>
+
+</html>
